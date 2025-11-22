@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Activate Your OncoXpert Account</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f4f4f4;
+      }
+      .email-container {
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .logo {
+        color: #2563eb;
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+      .activation-button {
+        display: inline-block;
+        background-color: #2563eb;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin: 20px 0;
+        font-weight: bold;
+      }
+      .activation-button:hover {
+        background-color: #1d4ed8;
+      }
+      .footer {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+      }
+      .warning {
+        background-color: #fef3c7;
+        border: 1px solid #f59e0b;
+        padding: 15px;
+        border-radius: 5px;
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <div class="logo">OncoXpert</div>
+        <h2>Welcome to OncoXpert!</h2>
+      </div>
+
+      <p>Hi <strong>{{ user.username }}</strong>,</p>
+
+      <p>
+        Thank you for registering with OncoXpert - your trusted platform for
+        cancer detection and medical consultation.
+      </p>
+
+      <p>
+        To complete your registration and activate your account, please click
+        the button below:
+      </p>
+
+      <div style="text-align: center">
+        <a href="{{ activation_url }}" class="activation-button"
+          >Activate My Account</a
+        >
+      </div>
+
+      <p>Or copy and paste this link into your browser:</p>
+      <p style="word-break: break-all; color: #2563eb">{{ activation_url }}</p>
+
+      <div class="warning">
+        <strong>⚠️ Important:</strong> This activation link will expire soon for
+        security reasons. Please activate your account as soon as possible.
+      </div>
+
+      <p>Once activated, you'll be able to:</p>
+      <ul>
+        <li>Access cancer detection services</li>
+        <li>Consult with verified doctors</li>
+        <li>Manage your medical cases</li>
+        <li>Track your health journey</li>
+      </ul>
+
+      <p>If you didn't create this account, please ignore this email.</p>
+
+      <div class="footer">
+        <p>
+          Best regards,<br />
+          <strong>The OncoXpert Team</strong>
+        </p>
+        <p>This is an automated message, please do not reply to this email.</p>
+      </div>
+    </div>
+  </body>
+</html>
